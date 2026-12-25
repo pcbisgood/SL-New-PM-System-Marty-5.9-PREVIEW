@@ -76,11 +76,11 @@ The **Christmas Box** holds one random mount egg.
 
 - **Two tabs.** `P` opens the pets, `K` the mounts.
 - **The creature in 3D.** Drag to turn it, with its costume on.
-- **The whole list.** Look at any creature, summoned or not.
+- **The whole list.** Every creature with its own face in 3D. Look at any of them, summoned or not.
 - **Stats you can read.** Own value, equipment bonus and total.
 - **One click away.** Hatch, feed, evolve, rename, change nature, revive, summon, ride.
 
-![The window open in the game](images/window-in-game.jpg)
+![The window open in the game: the pet wears a costume, in the list too](images/window-in-game.jpg)
 
 **Two spheres always in sight**, one for the pet and one for the mount: portrait, life, experience from monsters, experience from items and the crystal of the stage. Rest the mouse on them to read the numbers. Click the portrait to hide the creature on your screen only: its bonuses stay, and the other players still see it.
 
@@ -108,7 +108,7 @@ Four slots for each creature. The blacksmith upgrades the items with the materia
 
 **Bond.** Time spent together makes the creature stronger, up to **+100%** of birth and growth. It takes 365 days, or only 100 with the five [daily missions](#daily-missions) every day.
 
-![A level 127 pet with innate ability, Pet Attack and Bond](images/expansion-window.jpg)
+![A pet at its last stage with innate ability, Pet Attack and Bond](images/expansion-window.jpg)
 
 ## 23 skills
 
