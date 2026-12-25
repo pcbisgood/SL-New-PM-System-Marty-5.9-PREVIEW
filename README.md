@@ -1,263 +1,286 @@
-# Pet e mount che crescono
+# Growing Pets & Mounts
 
-**Pet e mount che crescono insieme al giocatore.** Nascono da un uovo, arrivano al livello 127, si evolvono, combattono, raccolgono il bottino ed esplorano le mappe da soli. Tutto in una sola finestra, con la creatura in 3D.
+**Pets and mounts that grow up with the player.** They hatch from eggs, reach level 127, evolve, fight, pick up the loot and explore the maps by themselves. All in one window, with the creature in 3D.
 
-**Shinsoo Lab**, per **Metin2 Marty 5.9**
+**Shinsoo Lab** release for **Metin2 Marty 5.9**
 
-![La finestra con un leone all'ultimo stadio](images/window-mount.jpg)
+![The window with a lion at its last stage](images/window-mount.jpg)
 
-| Creature | Livelli | Stadi | Abilità | Costumi | Moduli |
+| Creatures | Levels | Stages | Skills | Costumes | Modules |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | **26** | **127** | **4** | **23** | **14** | **9** |
 
-## Ogni uovo è una storia diversa
+## Contents
 
-- **Incubatrice in 3D.** Scegli il nome, o lascia che il dado ne scriva uno.
-- **Otto nature.** Assegnate alla nascita, decidono quanto crescono vita, attacco e difesa.
-- **Sigillo.** Custodisce la creatura: un clic per evocarla, uno per ritirarla.
-- **Doppia esperienza.** Una barra si riempie con i mostri, l'altra con gli oggetti.
-- **Una vita da curare.** La creatura va nutrita. Se muore, puoi farla rinascere.
-- **Sempre modificabile.** Cambio nome, cambio natura e trasportino per cederla a un altro giocatore.
+- [Every egg is a different story](#every-egg-is-a-different-story)
+- [Four stages](#four-stages)
+- [26 creatures to collect](#26-creatures-to-collect)
+- [One window for everything](#one-window-for-everything)
+- [Equipment from +0 to +9](#equipment-from-0-to-9)
+- [Innate ability and Bond](#innate-ability-and-bond)
+- [23 skills](#23-skills)
+- [Pet Attack](#pet-attack)
+- [Advanced leadership](#advanced-leadership)
+- [Automatic pickup with a filter](#automatic-pickup-with-a-filter)
+- [Belt and automatic potions](#belt-and-automatic-potions)
+- [Exploration](#exploration)
+- [Daily missions](#daily-missions)
+- [In the saddle](#in-the-saddle)
+- [Costumes](#costumes)
+- [Nine modules](#nine-modules)
+- [Installation](#installation)
+- [Status](#status)
 
-![L'incubatrice](images/incubator.jpg)
+## Every egg is a different story
 
-![Il nutrimento allunga la vita](images/feeding.jpg)
+- **3D incubator.** Choose a name, or let the die write one.
+- **Eight natures.** Drawn at birth, they decide how fast life, attack and defence grow.
+- **Seal.** It holds the creature: one click to summon it, one to send it away.
+- **Two kinds of experience.** One bar fills with monsters, the other with items.
+- **A life to look after.** Feed your creature. If it dies, you can bring it back.
+- **Always yours to change.** New name, new nature, and a transport box to give it to another player.
 
-![Il cambio di natura](images/change-of-nature.jpg)
+![The incubator](images/incubator.jpg)
 
-![Il sigillo riassume livello, bonus, abilità e vita](images/seal-tooltip.jpg)
+![Feeding a mount to extend its life](images/feeding.jpg)
 
-## Quattro stadi
+![The change of nature](images/change-of-nature.jpg)
 
-Le evoluzioni arrivano ai livelli 40, 80 e 81. Servono libri e perle, e ognuna apre un posto abilità.
+![The seal shows level, bonuses, skills and time left](images/seal-tooltip.jpg)
 
-Le mount cambiano aspetto quando si evolvono, anche con il giocatore in sella. I pet conservano la loro forma, oppure la cambiano all'ultimo stadio se attivi l'opzione. Alcune famiglie di mount usano ancora lo stesso modello per due stadi: puoi inserire i tuoi.
+## Four stages
 
-![I quattro stadi del leone in gioco](images/stages-in-game.jpg)
+Evolutions come at levels 40, 80 and 81. They need books and pearls, and each one opens a skill slot.
 
-![Gli stessi stadi nella finestra 3D](images/stages-lion.jpg)
+Mounts change shape as they evolve, even while you ride. Pets keep their shape, or change it at the last stage if you turn the option on. Some mount families still use one model for two stages: you can put in your own.
 
-![Il pulsante si accende quando la creatura è pronta](images/evolution.jpg)
+![The four stages of the lion in the game](images/stages-in-game.jpg)
 
-## 26 creature da collezionare
+![The same stages in the 3D window](images/stages-lion.jpg)
 
-**13 pet:** scimmia, ragno, Razador, Nemere, drago blu, drago rosso, Azraeluccio, Boia paffuto, Baashido, Nessie, Exedyar, drago bianco, Guardia.
+![The button lights up when the creature is ready](images/evolution.jpg)
 
-![Uova e sigilli dei pet](images/icons-pets.png)
+## 26 creatures to collect
 
-**13 famiglie di mount:** leone, tigre, lupo, cinghiale, renna maschio, renna femmina, dinosauro, tacchino, lupo d'inverno, cavallo lunare, mammut, alpaca, cerbero.
+**13 pets:** Monkey, Spider, Razador, Nemere, Blue Dragon, Red Dragon, Mini Azrael, Fat Mini Executor, Baby Baashido, Nessie, Exedyar, White Dragon, Guardian.
 
-![Uova e sigilli delle mount](images/icons-mounts.png)
+![Pet eggs and seals](images/icons-pets.png)
 
-La **Scatola di Natale** contiene un uovo di mount scelto dalla sorte.
+**13 mount families:** Lion, Tiger, Wolf, Boar, Male Reindeer, Female Reindeer, Dinosaur, Turkey, Winter Wolf, Moon Horse, Mammoth, Alpaca, Cerberus.
 
-## Una finestra per tutto
+![Mount eggs and seals](images/icons-mounts.png)
 
-- **Due schede.** `P` apre i pet, `K` le mount.
-- **Creatura in 3D.** Trascinala per girarla, con il costume addosso.
-- **Elenco completo.** Consulti ogni creatura, evocata o no.
-- **Statistiche leggibili.** Valore proprio, bonus dell'equipaggiamento e totale.
-- **Tutto a un clic.** Schiudere, nutrire, evolvere, rinominare, cambiare natura, far rinascere, evocare, cavalcare.
+The **Christmas Box** holds one random mount egg.
 
-![La finestra aperta in gioco](images/window-in-game.jpg)
+## One window for everything
 
-**Due sfere sempre in vista**, una per il pet e una per la mount: ritratto, vita, esperienza da mostri, esperienza da oggetti e cristallo dello stadio. Passa il mouse per leggere i numeri. Un clic sul ritratto nasconde la creatura solo sul tuo schermo: i bonus restano attivi e gli altri giocatori la vedono.
+- **Two tabs.** `P` opens the pets, `K` the mounts.
+- **The creature in 3D.** Drag to turn it, with its costume on.
+- **The whole list.** Look at any creature, summoned or not.
+- **Stats you can read.** Own value, equipment bonus and total.
+- **One click away.** Hatch, feed, evolve, rename, change nature, revive, summon, ride.
 
-![Le sfere di pet e mount](images/spheres.jpg)
+![The window open in the game](images/window-in-game.jpg)
 
-## Equipaggiamento da +0 a +9
+**Two spheres always in sight**, one for the pet and one for the mount: portrait, life, experience from monsters, experience from items and the crystal of the stage. Rest the mouse on them to read the numbers. Click the portrait to hide the creature on your screen only: its bonuses stay, and the other players still see it.
 
-Quattro posti per ogni creatura. Il fabbro potenzia gli oggetti con materiali e pergamene del tuo server. Il bonus segue anche il livello della creatura.
+![The spheres of pet and mount](images/spheres.jpg)
 
-| Oggetto | Per | Effetto |
+## Equipment from +0 to +9
+
+Four slots for each creature. The blacksmith upgrades the items with the materials and scrolls of your server. The bonus also follows the level of the creature.
+
+| Item | For | What it does |
 |---|---|---|
-| **Collare / Bardatura** | pet / mount | statistiche di nascita da +50% a +100% |
-| **Ciondolo** | entrambi | abilità passive dei libri da +50% a +100% |
-| **Chiave** | entrambi | apre il quarto e il quinto posto abilità all'ultimo stadio |
-| **Zanna** | pet | Pet Attack |
-| **Stendardo** | mount | Guida avanzata |
+| **Collar / Harness** | pet / mount | birth stats from +50% to +100% |
+| **Charm** | both | passive skills from books, from +50% to +100% |
+| **Skill Key** | both | opens the fourth and the fifth skill slot at the last stage |
+| **Fang** | pet | Pet Attack |
+| **Banner** | mount | advanced leadership |
 
-![Il fabbro potenzia un Collare](images/blacksmith.jpg)
+![The blacksmith upgrades a collar](images/blacksmith.jpg)
 
-## Abilità innata e Legame
+## Innate ability and Bond
 
-**Abilità innata.** Ogni creatura nasce con un bonus tutto suo, estratto fra quelli degli oggetti. Cresce con il livello, non cambia mai e non occupa un posto abilità.
+**Innate ability.** Every creature hatches with a bonus of its own, out of the ones items can have. It grows with the level, never changes and takes no skill slot.
 
-![La descrizione dell'abilità innata](images/innate-ability.jpg)
+![The tooltip of the innate ability](images/innate-ability.jpg)
 
-**Legame.** Il tempo passato insieme rafforza la creatura, fino a **+100%** di nascita e crescita. Servono 365 giorni, o solo 100 con le cinque missioni giornaliere fatte ogni giorno.
+**Bond.** Time spent together makes the creature stronger, up to **+100%** of birth and growth. It takes 365 days, or only 100 with the five [daily missions](#daily-missions) every day.
 
-![Un pet di livello 127 con abilità innata, Pet Attack e Legame](images/expansion-window.jpg)
+![A level 127 pet with innate ability, Pet Attack and Bond](images/expansion-window.jpg)
 
-## 23 abilità
+## 23 skills
 
-Ognuna ha 20 livelli. Si imparano dai libri e si migliorano con altri libri uguali. Puoi rimuoverne una o azzerarle tutte. Tre posti si aprono con le evoluzioni, due con la Chiave.
+Each one has 20 levels. Learn them from books and raise them with more of the same book. Remove one, or all of them. Three slots open with the evolutions, two with the Skill Key.
 
-![La scheda delle abilità](images/skills.jpg)
+![The Skills tab](images/skills.jpg)
 
-| Abilità | Effetto |
+| Skill | Effect |
 |---|---|
-| Resistenza (Guerriero, Sura, Ninja, Shamano, Lycan) | cinque abilità, meno danni da quella classe |
-| Berserker | più valore d'attacco |
-| Antimagia | più resistenza alla magia |
-| Accelerazione | ricarica più rapida delle abilità |
-| Perforazione | più colpi perforanti |
-| Rigenerazione | ripristina PV sotto il 20% |
-| Vampiro | sottrae PV al nemico |
-| Spirito | sottrae PM al nemico |
-| Barriera | blocca danni fisici |
-| Specchio | riflette i danni subiti |
-| Drop di Yang | più yang |
-| Gittata | arco con portata maggiore |
-| Invincibilità | possibile invincibilità temporanea |
-| Guarigione | toglie sanguinamento, veleno e rallentamento |
-| Alchimista | pozioni più efficaci |
-| Cacciatore di mostri | più forte contro i mostri |
-| Occhio acuto | più esperienza |
-| Assorbi vita | PV dai mostri uccisi |
-| Piuma | camminata leggera per poco tempo |
+| Resistance (Warrior, Sura, Ninja, Shaman, Lycan) | five skills, less damage from that class |
+| Berserker | more attack value |
+| Anti Magic | more resistance to magic |
+| Haste | shorter skill cooldown |
+| Drill | more piercing hits |
+| Restoration | gives back HP below 20% |
+| Vampire | steals HP from the enemy |
+| Spirit | steals SP from the enemy |
+| Block | blocks physical damage |
+| Reflect | returns damage to the enemy |
+| Yang Drop | more yang |
+| Range | longer bow range |
+| Immortality | a chance of being immortal for a short time |
+| Healing | removes bleeding, poison and slowness |
+| Brewmaster | stronger potions |
+| Monster Hunter | strong against monsters |
+| Keen Eye | more experience |
+| Life Leech | HP from defeated monsters |
+| Featherlight | light walking for a short time |
 
 ## Pet Attack
 
-Con la Zanna il pet colpisce il tuo bersaglio ogni 2 secondi, fino al 50% del tuo colpo normale. Attacca mostri e pietre Metin, mai i giocatori. Esperienza, bottino e missioni sono tuoi e contano una volta sola.
+With a Fang the pet hits your target every 2 seconds, for up to 50% of your normal hit. It attacks monsters and Metin stones, never players. Experience, drops and quests are yours and count once.
 
-![Il pet attacca una pietra Metin](images/pet-attack.jpg)
+![The pet attacks a Metin stone](images/pet-attack.jpg)
 
-## Guida avanzata
+## Advanced leadership
 
-Con lo Stendardo sulla mount, i sei bonus della Guida partono appena sali in sella. **Non serve un gruppo.** Crescono a ogni potenziamento e sono pieni a +9, come al livello P.
+With a Banner on the mount, all six bonuses of the leadership skill start as soon as you are in the saddle. **No party needed.** They grow with each upgrade and are full, as at level P, at +9.
 
-| Bonus | Stendardo +5 | Stendardo +9 |
+| Bonus | Banner +5 | Banner +9 |
 |---|---:|---:|
-| Attacco | +44 | **+85** |
-| Velocità d'attacco | +3% | **+7%** |
-| Vita | +891 | **+1862** |
-| Durata dei buff | +31 s | **+61 s** |
+| Attack | +44 | **+85** |
+| Attack speed | +3% | **+7%** |
+| Life | +891 | **+1862** |
+| Buff duration | +31 s | **+61 s** |
 | Mana | +373 | **+775** |
-| Difesa | +22 | **+42** |
+| Defence | +22 | **+42** |
 
-*Valori del personaggio di prova, livello 99.*
+*Values of the level 99 test character.*
 
-![La scheda della Guida con uno Stendardo +5](images/leadership.jpg)
+![The Leadership tab with a +5 Banner](images/leadership.jpg)
 
-## Raccolta automatica con filtro
+## Automatic pickup with a filter
 
-Dal livello 41 il pet raccoglie oggetti e yang appena cadono. Gli oggetti si uniscono alle pile già presenti. Con l'inventario pieno restano a terra e sono tuoi.
+From level 41 the pet picks up items and yang the moment they fall. Items join the stacks you already have. With a full inventory they stay on the ground and are yours.
 
-![Yang e oggetti già in tasca, niente a terra](images/pickup.jpg)
+![Yang and items received at once, nothing on the ground](images/pickup.jpg)
 
-**Sette categorie da accendere o spegnere:** yang, armi, armature, pozioni, materiali, libri e pietre, tutto il resto. La scelta viene salvata.
+**Seven kinds to switch on or off:** yang, weapons, armour, potions, materials, books and stones, everything else. The choice is saved.
 
-![Il filtro del bottino](images/loot-filter.jpg)
+![The loot filter](images/loot-filter.jpg)
 
-## Cintura e pozioni automatiche
+## Belt and automatic potions
 
-Pet e mount aprono fino a 16 posti della cintura, metà ciascuno. Funziona anche senza cintura. Se la indossi, i suoi posti si aggiungono.
+Pet and mount open up to 16 belt slots, half each. No belt is needed. If you wear one, its slots are added.
 
-| Livello di entrambi | 16 | 32 | 64 | 96 | 127 |
+| Level of both | 16 | 32 | 64 | 96 | 127 |
 |---|:---:|:---:|:---:|:---:|:---:|
-| Posti aperti | 2 | 4 | 8 | 12 | **16** |
+| Open slots | 2 | 4 | 8 | 12 | **16** |
 
-**Pozioni automatiche.** Quando finisce l'effetto di una pozione, parte la successiva: attacco, difesa, velocità e statistiche restano attivi finché hai pozioni.
+**Automatic potions.** When the effect of a potion ends, the next one starts: attack, defence, speed and stats stay active as long as you have potions.
 
-![16 posti aperti, un punto d'oro sulle pozioni automatiche](images/belt-slots.jpg)
+![16 open slots, a gold dot on the automatic potions](images/belt-slots.jpg)
 
-## Esplorazione
+## Exploration
 
-Dal livello 41 il pet esplora una mappa da solo per 1, 2 o 4 ore, **anche a gioco chiuso**. Il bottino ti aspetta in una finestra.
+From level 41 the pet explores a map by itself for 1, 2 or 4 hours, **also while you are offline**. The loot waits for you in a window.
 
-![La scelta della mappa e delle ore](images/exploration.jpg)
+![The choice of the map and of the hours](images/exploration.jpg)
 
-- **Bottino vero.** Solo oggetti dei mostri di quella mappa, con le loro normali probabilità.
-- **19 mappe.** Il livello del pet decide dove può andare e cosa può trovare.
-- **Richiamo libero.** Lo interrompi quando vuoi e tieni ciò che ha trovato.
-- **Equilibrio.** Viaggia un pet alla volta, poi riposa quanto è stato via.
-- **Niente si perde.** Ciò che non entra nell'inventario aspetta nella finestra.
+- **Real loot.** Only items of the monsters of that map, with their normal chances.
+- **19 maps.** The level of the pet decides where it can go and what it can find.
+- **Call it back at any time** and keep what it found.
+- **Balanced.** One pet at a time, then it rests as long as it was away.
+- **Nothing is lost.** What does not fit in the inventory waits in the window.
 
-| Stadio del pet | 1 | 2 | 3 | 4 |
+| Stage of the pet | 1 | 2 | 3 | 4 |
 |---|:---:|:---:|:---:|:---:|
-| Mostri ogni ora | 200 | 300 | 450 | **600** |
-| Pietre Metin ogni ora, dove ci sono | - | - | - | **2** |
+| Monsters each hour | 200 | 300 | 450 | **600** |
+| Metin stones each hour, where there are any | - | - | - | **2** |
 
-![Il bottino di quattro ore](images/exploration-loot.jpg)
+![The loot of four hours](images/exploration-loot.jpg)
 
-## Missioni giornaliere
+## Daily missions
 
-Cinque missioni al giorno per **ogni** pet e **ogni** mount. Ognuna aggiunge lo 0,145% di Legame. Cambiano a mezzanotte e sono sempre alla portata di quella creatura.
+Five missions a day for **every** pet and **every** mount. Each one adds 0.145% of Bond. They change at midnight and are always possible for that creature.
 
-- **Per tutti:** 100 mostri, 3 pietre Metin, 60 minuti insieme, un pasto, 5% di un livello.
-- **Per i pet:** 50 oggetti raccolti, un'esplorazione completa, 100 colpi di Pet Attack.
-- **Per le mount:** 30 minuti in sella, 5 chilometri, 50 mostri in sella.
+- **For all:** 100 monsters, 3 Metin stones, 60 minutes together, one meal, 5% of a level.
+- **For pets:** 50 items picked up, a complete exploration, 100 hits of Pet Attack.
+- **For mounts:** 30 minutes in the saddle, 5 kilometres, 50 monsters in the saddle.
 
-![Le missioni di un pet](images/daily-missions.jpg)
+![The missions of a pet](images/daily-missions.jpg)
 
-## In sella
+## In the saddle
 
-`Ctrl+G` per salire e scendere. Combatti senza scendere, con il pet al tuo fianco. Bonus, vita ed esperienza della mount continuano. `Ctrl+H` chiama ancora il vecchio cavallo.
+`Ctrl+G` gets you on and off. Fight without getting off, with the pet at your side. Bonuses, life and experience of the mount go on. `Ctrl+H` still calls the old horse.
 
-![Combattimento in sella](images/fighting-in-the-saddle.jpg)
+![Fighting in the saddle](images/fighting-in-the-saddle.jpg)
 
-![Pet e mount insieme](images/pet-and-mount.jpg)
+![Pet and mount together](images/pet-and-mount.jpg)
 
-![In sella, con il pet accanto](images/riding.jpg)
+![Riding, with the pet beside](images/riding.jpg)
 
-## Costumi
+## Costumes
 
-Cambiano solo l'aspetto, anche in sella. Nome, livello, bonus e abilità restano uguali. Li provi nella finestra prima di indossarli.
+They change only the look, also in the saddle. Name, level, bonuses and skills stay the same. Try a costume on in the window before you wear it.
 
-- **Pet:** Fenice di Fuoco, Fenice di Ghiaccio, Pinguino, Orso Polare, Schiaccianoci, Elfo Rosso, Gnomo di Natale.
-- **Mount:** Drago Nirvana, Drago Samsara, Drago di Magma, Drago del Nord, Sfinge Bianca, Kitsune Rosso, Cane da Slitta.
-- Elfo Rosso e Cane da Slitta esistono anche in versione da 7 giorni.
+- **Pets:** Fire Phoenix, Ice Phoenix, Penguin, Polar Bear, Nutcracker, Red Elf, Santa Gnome.
+- **Mounts:** Nirvana Dragon, Samsara Dragon, Magma Dragon, Northwind Dragon, White Sphinx, Crimson Kitsune, Sled Dog.
+- Red Elf and Sled Dog also come as seven-day versions.
 
-![I costumi](images/icons-costumes.png)
+![The costumes](images/icons-costumes.png)
 
-![Pet e mount con un costume](images/costumes-in-game.jpg)
+![Pet and mount with a costume](images/costumes-in-game.jpg)
 
-![In sella al Drago Nirvana](images/riding-costume.jpg)
+![Riding the Nirvana Dragon](images/riding-costume.jpg)
 
-![Pinguino e lupo d'inverno](images/penguin-and-wolf.jpg)
+![A penguin and a winter wolf](images/penguin-and-wolf.jpg)
 
-![Prova di un costume da pet](images/costumes-pet.jpg)
+![Trying a pet costume](images/costumes-pet.jpg)
 
-![Prova di un costume da mount](images/costumes-mount.jpg)
+![Trying a mount costume](images/costumes-mount.jpg)
 
-## Nove moduli
+## Nine modules
 
-Installi solo ciò che ti serve. Ogni modulo ha la sua macro e la sua guida in inglese.
+Install only what you want. Each module has its own macro and its own guide.
 
-| Modulo | Cosa porta | Richiede |
+| Module | What it brings | Needs |
 |---|---|---|
-| Pet | uova, crescita, evoluzioni, abilità | - |
-| Mount | 13 famiglie da cavalcare | Pet |
-| Costumi | 14 aspetti | Pet; per i costumi delle mount anche Mount |
-| Finestra comune | vista 3D, sfere, equipaggiamento, cinque abilità | Pet, Mount |
-| Espansione | abilità innata, Legame, +0/+9, Pet Attack, Guida | Finestra comune |
-| Cintura | fino a 16 posti, pozioni automatiche | Pet, Mount |
-| Raccolta | oggetti e yang, con filtro | Pet; per la scheda del filtro anche Espansione |
-| Esplorazione | viaggi di 1, 2 o 4 ore con bottino | Espansione |
-| Missioni | cinque al giorno per creatura | Espansione |
+| Pets | eggs, growth, evolutions, skills | - |
+| Mounts | 13 families to ride | Pets |
+| Costumes | 14 looks | Pets; for mount costumes also Mounts |
+| Common window | 3D view, spheres, equipment, five skills | Pets, Mounts |
+| Expansion | innate ability, Bond, +0 to +9, Pet Attack, leadership | Common window |
+| Belt | up to 16 slots, automatic potions | Pets, Mounts |
+| Pickup | items and yang, with a filter | Pets; for the filter tab also Expansion |
+| Exploration | journeys of 1, 2 or 4 hours with loot | Expansion |
+| Daily missions | five a day for each creature | Expansion |
 
-**Per il tuo server**
+**For your server**
 
-- **Decide tutto il server.** Il client mostra soltanto.
-- **Impostazioni in file di testo** per espansione, cintura, raccolta, esplorazione e missioni.
-- **Comandi GM** per provare livello, stadio, Legame, viaggi e missioni.
-- **Aperto ai tuoi contenuti:** aggiungi costumi ed equipaggiamento, e decidi come i giocatori ottengono gli oggetti.
-- **Testi** in inglese, italiano e tedesco.
-- **Extra:** oggetti utili evidenziati nell'inventario e 6 incastonature invece di 3 (le pietre ne usano ancora 3).
+- **The server decides everything.** The client only shows what it receives.
+- **Settings in text files** for expansion, belt, pickup, exploration and missions: levels, hours, rewards, limits.
+- **GM commands** to try level, stage, Bond, journeys and missions.
+- **Open to your own content:** add costumes and equipment, and decide how players get the items.
+- **English, Italian and German** texts.
+- **Extras:** useful items are marked in the inventory, and items have 6 sockets instead of 3 (stones still use 3).
 
-## Installazione
+## Installation
 
-Nessuna patch e nessun programma da avviare. Ogni file ha **lo stesso nome del file da modificare** e dice cosa cercare e cosa incollare. Codice di server e client, immagini, testi e script del database sono inclusi. Nessun file proto da modificare.
+No patches and no scripts to run. Each file has **the same name as the file you have to edit** and tells you what to search for and what to paste. Server and client code, pictures, texts and database scripts are included. No proto file has to be edited.
 
-**Servono** Marty 5.9, Visual Studio build tools v145 per Win32 e MariaDB, o MySQL con la piccola modifica indicata nella guida.
+**You need** Marty 5.9, Visual Studio build tools v145 for Win32, and MariaDB, or MySQL with the small change told in the pet guide.
 
-## Stato
+The release comes with a complete guide: order of the modules, first test, items and settings.
 
-Provato in gioco su Windows, con un giocatore e client in inglese. Espansione, Cintura, Raccolta, Esplorazione e Missioni sono in **anteprima**. Non ancora provati: gruppi, molti giocatori insieme, FreeBSD e un'installazione completa seguendo tutte le guide.
+## Status
 
-## Crediti
+Played on Windows with one player and the client in English. Expansion, Belt, Pickup, Exploration and Daily missions are **previews**. Not tested yet: parties, many players together, FreeBSD, and a full installation made by following all the guides. Every guide lists what was and was not tested.
 
-Realizzato da **Shinsoo Lab** per Marty 5.9. La base dei pet deriva da Petsystem 2.0 di **Aslan**, con parti di **blackdragonx61** e **penger**.
+## Credits
 
-Metin2, i suoi modelli, le icone e i suoni appartengono ai rispettivi proprietari. Schermate riprese in Marty 5.9.
+Made by **Shinsoo Lab** for Marty 5.9. The pets are based on Petsystem 2.0 by **Aslan**, with parts by **blackdragonx61** and **penger**.
+
+Metin2, its models, icons and sounds belong to their respective owners. The pictures were taken in Marty 5.9.
