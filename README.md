@@ -8,7 +8,7 @@
 
 | Creatures | Levels | Stages | Skills | Costumes | Modules |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **26** | **127** | **4** | **23** | **14** | **10** |
+| **26** | **127** | **4** | **30** | **14** | **11** |
 
 ## Contents
 
@@ -18,7 +18,7 @@
 - [One window for everything](#one-window-for-everything)
 - [Equipment from +0 to +9](#equipment-from-0-to-9)
 - [Innate ability and Bond](#innate-ability-and-bond)
-- [23 skills](#23-skills)
+- [30 skills](#30-skills)
 - [Pet Attack](#pet-attack)
 - [Advanced leadership](#advanced-leadership)
 - [Automatic pickup with a filter](#automatic-pickup-with-a-filter)
@@ -27,7 +27,7 @@
 - [Daily missions](#daily-missions)
 - [In the saddle](#in-the-saddle)
 - [Costumes](#costumes)
-- [Ten modules](#ten-modules)
+- [Eleven modules](#eleven-modules)
 - [Installation](#installation)
 - [Status](#status)
 
@@ -36,8 +36,8 @@
 - **3D incubator.** Choose a name, or let the die write one.
 - **Eight natures.** Drawn at birth, they decide how fast life, attack and defence grow.
 - **Seal.** It holds the creature: one click to summon it, one to send it away.
-- **Two kinds of experience.** One bar fills with monsters, the other with items.
-- **A life to look after.** Feed your creature. If it dies, you can bring it back.
+- **Two kinds of experience.** One bar fills with monsters, the other with items you feed. The level goes up when both are full.
+- **A life to look after.** Feed your creature. If it dies you can bring it back, but its Bond starts again.
 - **Always yours to change.** New name, new nature, and a transport box to give it to another player.
 
 ![The incubator](images/incubator.jpg)
@@ -46,13 +46,13 @@
 
 ![The change of nature](images/change-of-nature.jpg)
 
-![The seal shows level, bonuses, skills, time left and a life bar](images/seal-tooltip.jpg)
+![The seals show level, bonuses, skills, time left and a life bar](images/seal-tooltip.jpg)
 
 ## Four stages
 
-Evolutions come at levels 40, 80 and 120. They need books and pearls, and each one opens a skill slot.
+Evolutions come at levels 40, 80 and 120. They need books and pearls, and each one opens a skill slot. At 40 and 80 the creature stops growing until it evolves. The last one can wait.
 
-Mounts change shape as they evolve, even while you ride. Pets keep their shape, or change it at the last stage if you turn the option on. Some mount families still use one model for two stages: you can put in your own.
+Mounts change shape as they evolve, even while you ride. Pets keep their shape, or change it at the level or stage you choose in the settings. Some mount families still use one model for two stages: you can put in your own.
 
 ![The four stages of the lion in the game](images/stages-in-game.jpg)
 
@@ -76,7 +76,7 @@ The **Christmas Box** holds one random mount egg.
 
 - **Two tabs.** `P` opens the pets, `K` the mounts.
 - **The creature in 3D.** Drag to turn it, with its costume on.
-- **The whole list.** Every creature with its own face in 3D. Look at any of them, summoned or not.
+- **The whole list.** Every creature with its own face in 3D. Look at any of them, summoned or not, with its level, skills and bonuses.
 - **Stats you can read.** Own value, equipment bonus and total.
 - **One click away.** Hatch, feed, evolve, rename, change nature, revive, summon, ride.
 
@@ -98,6 +98,8 @@ Four slots for each creature. The blacksmith upgrades the items with the materia
 | **Fang** | pet | Pet Attack |
 | **Banner** | mount | advanced leadership |
 
+![The Equipment tab: Collar, Charm, Skill Key and Fang](images/equipment-slots.jpg)
+
 ![The blacksmith upgrades a collar](images/blacksmith.jpg)
 
 ## Innate ability and Bond
@@ -106,13 +108,13 @@ Four slots for each creature. The blacksmith upgrades the items with the materia
 
 ![The tooltip of the innate ability](images/innate-ability.jpg)
 
-**Bond.** Time spent together makes the creature stronger, up to **+100%** of birth and growth. It takes 365 days, or only 100 with the five [daily missions](#daily-missions) every day.
+**Bond.** The longer a creature is yours, the stronger it gets: up to **+100%** of birth and growth. It grows from the hatching, day after day, also when the creature is not summoned. It takes 365 days, or only 100 with the five [daily missions](#daily-missions) every day. It starts again if the creature dies or goes to another player.
 
 ![A pet at its last stage with innate ability, Pet Attack and Bond](images/expansion-window.jpg)
 
-## 23 skills
+## 30 skills
 
-Each one has 20 levels. Learn them from books and raise them with more of the same book. Remove one, or all of them. Three slots open with the evolutions, two with the Skill Key.
+Each one has 20 levels, and a creature can have five. Learn them from books and raise them with more of the same book: it works half of the times. Remove one, or all of them. Three slots open with the evolutions, two with the Skill Key.
 
 ![The Skills tab](images/skills.jpg)
 
@@ -120,27 +122,45 @@ Each one has 20 levels. Learn them from books and raise them with more of the sa
 |---|---|
 | Resistance (Warrior, Sura, Ninja, Shaman, Lycan) | five skills, less damage from that class |
 | Berserker | more attack value |
-| Anti Magic | more resistance to magic |
+| Anti-Magic | more resistance to magic |
 | Haste | shorter skill cooldown |
 | Drill | more piercing hits |
-| Restoration | gives back HP below 20% |
-| Vampire | steals HP from the enemy |
-| Spirit | steals SP from the enemy |
-| Block | blocks physical damage |
-| Reflect | returns damage to the enemy |
+| Restoration | a chance to get HP back when you are at 20% or less |
+| Vampirism | steals HP from the enemy |
+| Spiritualism | steals SP from the enemy |
+| Bulwark | blocks physical damage |
+| Reflection | returns damage to the enemy |
 | Yang Drop | more yang |
 | Range | longer bow range |
-| Immortality | a chance of being immortal for a short time |
-| Healing | removes bleeding, poison and slowness |
-| Brewmaster | stronger potions |
+| Immortal | below half of your HP, a chance of being immortal for a short time |
+| Panacea | a chance to remove bleeding, poison and slowness |
+| Master Brewer | stronger potions |
 | Monster Hunter | strong against monsters |
-| Keen Eye | more experience |
-| Life Leech | HP from defeated monsters |
-| Featherlight | light walking for a short time |
+| Eagle Eyes | more experience |
+| Life Drain | HP from defeated monsters |
+| Light as a Feather | the book exists, the effect is not written yet |
+
+Seven more come with the module New skills, for pets and mounts:
+
+![Five of the seven new skills](images/skills-new.jpg)
+
+| Skill | Effect at level 20 |
+|---|---|
+| **Metin Breaker** | +15% damage to Metin stones |
+| **Boss Slayer** | +15% damage to bosses |
+| **Fortune** | +15% items from monsters, bosses and Metin stones |
+| **Fury** | every 30 seconds, 3 seconds with +30% damage to monsters and Metin stones, never to players |
+| **Explorer** | the exploring pet finds +20% monsters and Metin stones |
+| **Last Breath** | a deadly blow leaves you alive with 20% of your HP, and for 1.5 seconds nothing can hurt you. Once every 10 minutes |
+| **Guardian Angel** | 50% chance to remove at once each bad effect that hits you |
+
+**The same skill on pet and mount does not add up:** the higher one counts, for all the 30 skills. The player is warned before the book is used up, and can ask not to be told again.
+
+![The warning before the book](images/skills-same.jpg)
 
 ## Pet Attack
 
-With a Fang the pet hits your target every 2 seconds, for up to 50% of your normal hit. It attacks monsters and Metin stones, never players. Experience, drops and quests are yours and count once.
+With a Fang the pet hits your target every 2 seconds, for up to 50% of your normal hit. It attacks monsters and Metin stones, never players. The strength grows with the level of the pet and of the Fang. Experience, drops and quests are yours and count once.
 
 ![The pet attacks a Metin stone](images/pet-attack.jpg)
 
@@ -163,7 +183,7 @@ With a Banner on the mount, all six bonuses of the leadership skill start as soo
 
 ## Automatic pickup with a filter
 
-From level 41 the pet picks up items and yang the moment they fall. Items join the stacks you already have. With a full inventory they stay on the ground and are yours.
+From level 41 the summoned pet picks up items and yang of your monsters the moment they fall. Items join the stacks you already have. With a full inventory they stay on the ground and are yours.
 
 ![Yang and items received at once, nothing on the ground](images/pickup.jpg)
 
@@ -173,7 +193,7 @@ From level 41 the pet picks up items and yang the moment they fall. Items join t
 
 ## Belt and automatic potions
 
-Pet and mount open up to 16 belt slots, half each. No belt is needed. If you wear one, its slots are added.
+While they are summoned, pet and mount open up to 16 belt slots, half each. No belt is needed. If you wear one, its slots are added.
 
 | Level of both | 16 | 32 | 64 | 96 | 127 |
 |---|:---:|:---:|:---:|:---:|:---:|
@@ -195,7 +215,8 @@ Choose on an **illustrated map of the world**. The panel on the right shows what
 - **19 maps.** The level of the pet decides where it can go. A lock marks the places that are still too hard.
 - **You know before you leave.** Items, weapons and armour of that map, the most common first. Move the mouse over one to see how often it comes.
 - **Live loot.** While the pet is away you see what it has found up to that moment. Do you have what you need? **Call it back** and keep everything.
-- **Balanced.** One pet at a time, then it rests as long as it was away.
+- **Balanced.** One pet at a time, then a rest as long as the journey. Until it is over no other pet can leave.
+- **It really leaves.** The pet runs away from you and fades out.
 - **Nothing is lost.** What does not fit in the inventory waits in the window.
 
 | Stage of the pet | 1 | 2 | 3 | 4 |
@@ -247,7 +268,7 @@ They change only the look, also in the saddle. Name, level, bonuses and skills s
 
 ![Trying a mount costume](images/costumes-mount.jpg)
 
-## Ten modules
+## Eleven modules
 
 Install only what you want. Each module has its own macro and its own guide.
 
@@ -263,11 +284,12 @@ Install only what you want. Each module has its own macro and its own guide.
 | Exploration | journeys of 1, 2 or 4 hours with loot | Expansion |
 | Daily missions | five a day for each creature | Expansion |
 | Settings folder | every number in text files on the server | Expansion |
+| New skills | seven more skills, and pet and mount no longer add up the same one | Settings folder |
 
 **For your server**
 
 - **The server decides everything.** The client only shows what it receives.
-- **Everything in one folder.** Levels, costs, chances, stats, skills, costumes, equipment, rewards: thirteen text files on the server. Change a number and restart: no build, no patch for the players.
+- **Everything in one folder.** Levels, costs, chances, stats, skills, costumes, equipment, rewards: fourteen text files on the server. Change a number and restart: no build, no patch for the players.
 - **Mistakes are found at the start**, with file, line and reason.
 - **GM commands** to try level, stage, Bond, journeys and missions.
 - **Open to your own content:** add costumes and equipment, and decide how players get the items.
@@ -284,7 +306,7 @@ The release comes with a complete guide: order of the modules, first test, items
 
 ## Status
 
-Played on Windows with one player and the client in English. Expansion, Belt, Pickup, Exploration, Daily missions and the Settings folder are **previews**. Not tested yet: parties, many players together, FreeBSD, and a full installation made by following all the guides. Every guide lists what was and was not tested.
+Played on Windows with one player and the client in English. The windows were also opened with the Italian and German texts. Expansion, Belt, Pickup, Exploration, Daily missions, the Settings folder and the New skills are **previews**. Not tested yet: parties, many players together, FreeBSD, and a full installation made by following all the guides. Every guide lists what was and was not tested.
 
 ## Credits
 
