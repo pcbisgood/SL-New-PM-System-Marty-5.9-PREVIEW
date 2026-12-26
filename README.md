@@ -8,7 +8,7 @@
 
 | Creatures | Levels | Stages | Skills | Costumes | Modules |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **26** | **127** | **4** | **23** | **14** | **9** |
+| **26** | **127** | **4** | **23** | **14** | **10** |
 
 ## Contents
 
@@ -27,7 +27,7 @@
 - [Daily missions](#daily-missions)
 - [In the saddle](#in-the-saddle)
 - [Costumes](#costumes)
-- [Nine modules](#nine-modules)
+- [Ten modules](#ten-modules)
 - [Installation](#installation)
 - [Status](#status)
 
@@ -242,7 +242,7 @@ They change only the look, also in the saddle. Name, level, bonuses and skills s
 
 ![Trying a mount costume](images/costumes-mount.jpg)
 
-## Nine modules
+## Ten modules
 
 Install only what you want. Each module has its own macro and its own guide.
 
@@ -257,11 +257,13 @@ Install only what you want. Each module has its own macro and its own guide.
 | Pickup | items and yang, with a filter | Pets; for the filter tab also Expansion |
 | Exploration | journeys of 1, 2 or 4 hours with loot | Expansion |
 | Daily missions | five a day for each creature | Expansion |
+| Settings folder | every number in text files on the server | Expansion |
 
 **For your server**
 
 - **The server decides everything.** The client only shows what it receives.
-- **Settings in text files** for expansion, belt, pickup, exploration and missions: levels, hours, rewards, limits.
+- **Everything in one folder.** Levels, costs, chances, stats, skills, costumes, equipment, rewards: thirteen text files on the server. Change a number and restart: no build, no patch for the players.
+- **Mistakes are found at the start**, with file, line and reason.
 - **GM commands** to try level, stage, Bond, journeys and missions.
 - **Open to your own content:** add costumes and equipment, and decide how players get the items.
 - **English, Italian and German** texts.
@@ -277,7 +279,7 @@ The release comes with a complete guide: order of the modules, first test, items
 
 ## Status
 
-Played on Windows with one player and the client in English. Expansion, Belt, Pickup, Exploration and Daily missions are **previews**. Not tested yet: parties, many players together, FreeBSD, and a full installation made by following all the guides. Every guide lists what was and was not tested.
+Played on Windows with one player and the client in English. Expansion, Belt, Pickup, Exploration, Daily missions and the Settings folder are **previews**. Not tested yet: parties, many players together, FreeBSD, and a full installation made by following all the guides. Every guide lists what was and was not tested.
 
 ## Credits
 
