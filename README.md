@@ -46,11 +46,11 @@
 
 ![The change of nature](images/change-of-nature.jpg)
 
-![The seal shows level, bonuses, skills and time left](images/seal-tooltip.jpg)
+![The seal shows level, bonuses, skills, time left and a life bar](images/seal-tooltip.jpg)
 
 ## Four stages
 
-Evolutions come at levels 40, 80 and 81. They need books and pearls, and each one opens a skill slot.
+Evolutions come at levels 40, 80 and 120. They need books and pearls, and each one opens a skill slot.
 
 Mounts change shape as they evolve, even while you ride. Pets keep their shape, or change it at the last stage if you turn the option on. Some mount families still use one model for two stages: you can put in your own.
 
@@ -187,11 +187,14 @@ Pet and mount open up to 16 belt slots, half each. No belt is needed. If you wea
 
 From level 41 the pet explores a map by itself for 1, 2 or 4 hours, **also while you are offline**. The loot waits for you in a window.
 
-![The choice of the map and of the hours](images/exploration.jpg)
+![The map of the world: every region is a place to explore](images/exploration.jpg)
+
+Choose on an **illustrated map of the world**. The panel on the right shows what the pet can find there.
 
 - **Real loot.** Only items of the monsters of that map, with their normal chances.
-- **19 maps.** The level of the pet decides where it can go and what it can find.
-- **Call it back at any time** and keep what it found.
+- **19 maps.** The level of the pet decides where it can go. A lock marks the places that are still too hard.
+- **You know before you leave.** Items, weapons and armour of that map, the most common first. Move the mouse over one to see how often it comes.
+- **Live loot.** While the pet is away you see what it has found up to that moment. Do you have what you need? **Call it back** and keep everything.
 - **Balanced.** One pet at a time, then it rests as long as it was away.
 - **Nothing is lost.** What does not fit in the inventory waits in the window.
 
@@ -199,6 +202,8 @@ From level 41 the pet explores a map by itself for 1, 2 or 4 hours, **also while
 |---|:---:|:---:|:---:|:---:|
 | Monsters each hour | 200 | 300 | 450 | **600** |
 | Metin stones each hour, where there are any | - | - | - | **2** |
+
+![During the journey: the loot found so far](images/exploration-live.jpg)
 
 ![The loot of four hours](images/exploration-loot.jpg)
 
