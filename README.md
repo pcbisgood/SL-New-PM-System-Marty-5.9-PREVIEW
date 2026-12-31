@@ -48,6 +48,8 @@
 
 ![The seals show level, bonuses, skills, time left and a life bar](images/seal-tooltip.jpg)
 
+Costumes and classic seals with a time limit have the same bar.
+
 ## Four stages
 
 Evolutions come at levels 40, 80 and 120. They need books and pearls, and each one opens a skill slot. At 40 and 80 the creature stops growing until it evolves. The last one can wait.
@@ -289,7 +291,8 @@ Install only what you want. Each module has its own macro and its own guide.
 **For your server**
 
 - **The server decides everything.** The client only shows what it receives.
-- **Everything in one folder.** Levels, costs, chances, stats, skills, costumes, equipment, rewards: fourteen text files on the server. Change a number and restart: no build, no patch for the players.
+- **Everything in one folder.** Levels, costs, chances, stats, skills, equipment, rewards: thirteen text files on the server. Change a number and restart: no build, no patch for the players.
+- **Items in your protos.** Eggs, seals, books, equipment and costumes are normal lines of `item_proto`: change names, prices, icons and texts as you always do.
 - **Mistakes are found at the start**, with file, line and reason.
 - **GM commands** to try level, stage, Bond, journeys and missions.
 - **Open to your own content:** add costumes and equipment, and decide how players get the items.
@@ -298,7 +301,7 @@ Install only what you want. Each module has its own macro and its own guide.
 
 ## Installation
 
-No patches and no scripts to run. Each file has **the same name as the file you have to edit** and tells you what to search for and what to paste. Server and client code, pictures, texts and database scripts are included. No proto file has to be edited.
+No patches and no scripts to run. Each file has **the same name as the file you have to edit** and tells you what to search for and what to paste. Server and client code, pictures, texts and database scripts are included. The items are lines ready to paste into your protos, once for all the parts.
 
 **You need** Marty 5.9, Visual Studio build tools v145 for Win32, and MariaDB, or MySQL with the small change told in the pet guide.
 
